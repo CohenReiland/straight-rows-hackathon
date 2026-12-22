@@ -68,3 +68,7 @@ python -m demo.serve          # http://localhost:8000 (run both windows first)
 ```
 
 Built with help from Claude Code. No AI or network calls at runtime.
+
+## License
+
+MIT, see [LICENSE](LICENSE). It covers my code only. The files Bluestaq provided still belong to Bluestaq: the guide in `docs/`, the starter notebook, and everything in `submission/` and `scripts/`.
